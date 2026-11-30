@@ -17,4 +17,4 @@ Right-click `CUfont.ttf` → **Install**.
 
 ## License
 
-© 2026 bntr58. All rights reserved.
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/): public domain. Use it, change it, sell it, no credit required.
